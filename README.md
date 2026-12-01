@@ -47,3 +47,7 @@ The application stores account details and transaction records in separate binar
 
 ## Author
 Swethaa
+## Screenshots
+
+### Main Menu
+![Main Menu](images/main-menu.png)
