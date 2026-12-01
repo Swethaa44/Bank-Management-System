@@ -50,8 +50,7 @@ Swethaa
 ## Screenshots
 
 ### Main Menu
-![Main Menu](images/main-menu.png)
-## Screenshots
+![Bank Management System](images/bankmanagementrecord.png)
 
-### Main Menu
-![Bank Management System Main Menu](images/main-menu.png)
+### Bank Management System - Screenshot 2
+![Bank Management System Features](images/bankmanagementrecord2.png)
