@@ -1,0 +1,11 @@
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+
+# Banking data
+accounts.dat
+transactions.dat
+temp.dat
