@@ -51,3 +51,7 @@ Swethaa
 
 ### Main Menu
 ![Main Menu](images/main-menu.png)
+## Screenshots
+
+### Main Menu
+![Bank Management System Main Menu](images/main-menu.png)
